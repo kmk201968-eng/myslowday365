@@ -439,16 +439,17 @@
       transform-origin: 0% 42%;
     }
 
-    /* Ebook Card: img/3.webp — center book cover & mother-daughter illustration, hide right edge */
+    /* Card Image Frame */
     .frame-card {
       aspect-ratio: 4 / 3;
       border-radius: 16px;
       background-color: #3A2E25;
     }
+    /* Ebook Card: img/ebook.gif — center steaming cup & 《다시 걷는 마음》 cover, hide far-right corner */
     .frame-card--ebook img {
-      object-position: 26% 38%;
-      transform: scale(1.06);
-      transform-origin: 26% 38%;
+      object-position: 42% 52%;
+      transform: scale(1.03);
+      transform-origin: 42% 52%;
     }
 
     /* Blog Card: img/4.webp — showcase all onggi pots & 바위솔, hide bottom-right grass */
@@ -465,15 +466,14 @@
       transform-origin: 25% 50%;
     }
 
-    /* Garden Wide Banner: img/6.webp — hanok, stairs, onggi pots, flower path; hide bottom-right */
+    /* Garden Wide Banner: img/garden_butterflies.gif — 2:1 animated garden with two butterflies */
     .frame-garden {
-      aspect-ratio: 21 / 8.8;
+      aspect-ratio: 2 / 1;
       box-shadow: var(--shadow-soft);
     }
     .frame-garden img {
-      object-position: 0% 18%;
-      transform: scale(1.08);
-      transform-origin: 0% 0%;
+      object-position: center center;
+      transform: none;
     }
 
     /* ================================
@@ -589,7 +589,7 @@
     }
 
     .space-card:hover .frame-card--ebook img {
-      transform: scale(1.11);
+      transform: scale(1.07);
     }
     .space-card:hover .frame-card--blog img {
       transform: scale(1.12);
@@ -1173,13 +1173,12 @@
       }
 
       .frame-garden {
-        aspect-ratio: 16 / 9.6;
+        aspect-ratio: 16 / 9;
       }
 
       .frame-garden img {
-        object-position: 0% 15%;
-        transform: scale(1.16);
-        transform-origin: 0% 0%;
+        object-position: center center;
+        transform: none;
       }
 
       .spaces-head {
@@ -1346,8 +1345,8 @@
           <article class="space-card reveal">
             <div class="photo-frame frame-card frame-card--ebook">
               <img
-                src="img/3.webp"
-                alt="따뜻한 베이지 배경 위 《다시 걷는 마음》 에세이 책 표지"
+                src="img/ebook.gif"
+                alt="따뜻한 김이 모락모락 나는 커피와 《다시 걷는 마음》 에세이 책 표지"
                 loading="lazy"
               />
             </div>
@@ -1447,8 +1446,8 @@
         <div class="promise-banner reveal">
           <div class="photo-frame frame-garden">
             <img
-              src="img/6.webp"
-              alt="옹기 화분과 계절 꽃이 정겹게 어우러진 작은 마당 전경"
+              src="img/garden_butterflies.gif"
+              alt="노랑나비와 청록색 나비가 멀리서 날아오는 작은 마당 전경"
               loading="lazy"
             />
           </div>
